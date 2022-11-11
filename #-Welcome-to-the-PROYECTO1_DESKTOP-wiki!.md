@@ -3,7 +3,7 @@
 
   ![borrar_tabla](https://github.com/irenehernandezvelarde/PROYECTO1_DESKTOP/blob/dev/Images/borrar_tabla.png)
 
-* Para comenzar, usamos el comando _CREATE TABLE IF NOT EXISTS_ para crear una tabla en caso de que no exista previamente. Usamos el comando de creación a continuación para crear una tabla y definimos un nombre de tabla como «_userCredentials_». Hemos especificado algunos campos con los tipos de datos dentro de la tabla de _userCredentials_. Los campos de la tabla de mascotas incluyen **id**, **name** y **password** con los diferentes tipos de datos según sus necesidades.
+* Continuamos, usamos el comando _CREATE TABLE IF NOT EXISTS_ para crear una tabla en caso de que no exista previamente. Usamos el comando de creación a continuación para crear una tabla y definimos un nombre de tabla como «_userCredentials_». Hemos especificado algunos campos con los tipos de datos dentro de la tabla de _userCredentials_. Los campos de la tabla de mascotas incluyen **id**, **name** y **password** con los diferentes tipos de datos según sus necesidades.
 
    ![creacion_tabla](https://github.com/irenehernandezvelarde/PROYECTO1_DESKTOP/blob/dev/Images/creacion_tabla.png)
 
