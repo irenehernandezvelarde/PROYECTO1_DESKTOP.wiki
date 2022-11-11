@@ -1,4 +1,5 @@
 ## BASE DE DATOS SQLITE
+1. Eliminar la tabla por si previamente existe:
 * Para comenzar, usamos el comando _DROP TABLE IF EXISTS_ para asegurarnos de que no tenemos creada la tabla, ya que sino nos daría un error al intentar crear la misma tabla dos veces.
 
   ![borrar_tabla](https://github.com/irenehernandezvelarde/PROYECTO1_DESKTOP/blob/dev/Images/borrar_tabla.png)
